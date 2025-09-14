@@ -1,0 +1,4 @@
+google-adk[database]==1.13.0
+google-generativeai==0.8.5
+python-dotenv==1.1.1
+chromadb
